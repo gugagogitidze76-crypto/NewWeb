@@ -7,16 +7,55 @@ header {
   background-color: white;
   display: flex;
   justify-content: space-between;
-  margin: 0px 48px;
+  padding: 0px 48px;
   height: 12vh;
   align-items: center;
 }
 
 ul {
-  display: flex;
+  /* display: flex; */
   column-gap: 16px;
+  display: none;
 }
 
 li {
   list-style-type: none;
+}
+
+.burger {
+  display: block;
+}
+
+.brand {
+  background-color: red;
+  height: 90vh;
+  background-image: url("https://images.pexels.com/photos/691668/pexels-photo-691668.jpeg");
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center;
+  position: relative;
+}
+
+.text {
+  background-color: white;
+  position: absolute;
+  bottom: 120px;
+  left: 170px;
+}
+.text > p {
+  font-size: 24px;
+}
+
+.text > h4 {
+  font-size: 30px;
+}
+
+@media (min-width: 768px) {
+  ul {
+    display: flex;
+  }
+
+  .burger {
+    display: none;
+  }
 }
