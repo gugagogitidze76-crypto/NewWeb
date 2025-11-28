@@ -1,0 +1,22 @@
+* {
+  margin: 0;
+  padding: 0;
+}
+
+header {
+  background-color: white;
+  display: flex;
+  justify-content: space-between;
+  margin: 0px 48px;
+  height: 12vh;
+  align-items: center;
+}
+
+ul {
+  display: flex;
+  column-gap: 16px;
+}
+
+li {
+  list-style-type: none;
+}
