@@ -12,6 +12,11 @@ header {
   align-items: center;
 }
 
+body {
+  background-color: white;
+  padding-bottom: 100px;
+}
+
 ul {
   /* display: flex; */
   column-gap: 16px;
@@ -44,10 +49,84 @@ li {
 }
 .text > p {
   font-size: 24px;
+  font-weight: 400;
 }
 
 .text > h4 {
   font-size: 30px;
+}
+
+.section {
+  /* background-color: gray; */
+  display: flex;
+  justify-content: center;
+  column-gap: 24px;
+  position: relative;
+  bottom: 100px;
+}
+
+.section > section {
+  background-color: grey;
+  width: 25vw;
+  /* height: 300px; */
+  padding: 8px 8px 24px 8px;
+  display: flex;
+  flex-direction: column;
+  row-gap: 12px;
+}
+
+.section-two {
+  position: relative;
+  top: 24px;
+}
+
+.section-three {
+  position: relative;
+  top: 48px;
+}
+
+.section-image {
+  width: 380px;
+  height: 200px;
+}
+
+.section-imagetwo {
+  width: 380px;
+  height: 200px;
+}
+
+.section-imageth {
+  width: 380px;
+  height: 200px;
+}
+
+h3 {
+  margin-left: 400px;
+  bottom: 60px;
+  top: 50px;
+  background-color: white;
+}
+.tradition {
+  display: flex;
+  justify-content: center;
+  padding: 0px 48px;
+  column-gap: 24px;
+  background-color: gray;
+}
+
+.tradition-item {
+  height: 250px;
+  background-color: white;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+.tradition-item > img {
+  width: 100;
+  background-color: gray;
+  max-height: 70%;
+  object-fit: cover;
 }
 
 @media (min-width: 768px) {
@@ -57,5 +136,12 @@ li {
 
   .burger {
     display: none;
+  }
+}
+
+@media (min-width: 768) {
+  .section {
+    flex-direction: column;
+    align-items: center;
   }
 }
